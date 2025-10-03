@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "drugs",
+  "info": {
+    "singularName": "drug",
+    "pluralName": "drugs",
+    "displayName": "Drug"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "drugForm": {
+      "type": "string"
+    },
+    "dosage": {
+      "type": "string"
+    },
+    "amount": {
+      "type": "string"
+    },
+    "manufacturer": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    }
+  }
+}
